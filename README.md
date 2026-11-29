@@ -1,107 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Devesh%20Kumar%20Upadhyay&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer&descAlignY=58&descSize=18&descColor=7ecbff" width="100%"/>
+<br/>
+
+# Devesh Kumar Upadhyay
+
+**Full Stack .NET Developer** &nbsp;·&nbsp; Real-time systems, clean APIs, things that stay up
+
+<sub>Meerut, India &nbsp;·&nbsp; Open to work</sub>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/devesh-kumar-upadhyay)
+[![Email](https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:deveshkumarupadhayay@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=38bdf8)](https://github.com/devesh905)
+
+<br/>
+
+</div>
+
+---
+
+### About
+
+I build backend-heavy web applications on **ASP.NET Core**, with **React** on the front. Most of my work sits where data arrives continuously and has to be correct the moment it reaches the screen: device streams, live dashboards, event-driven services.
+
+I care about boring things done well: clear boundaries between layers, predictable APIs, and code the next person can read without a guide.
+
+<br/>
+
+### Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Digital ICU Management System**<br/>
+<sub>ASP.NET Core · SignalR · SQL Server · HL7 over TCP/IP</sub>
+
+Real-time monitoring platform that ingests bedside device data and streams vitals, including live ECG waveforms, to clinicians' dashboards.
+
+</td>
+<td width="50%" valign="top">
+
+**SmartFleet**<br/>
+<sub>Microservices · Docker · Redis · ASP.NET Core</sub>
+
+Fleet tracking platform split into independent services, built to learn and demonstrate production-style service design end to end.
+
+[View repository →](https://github.com/devesh905)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Lucy, Voice Assistant**<br/>
+<sub>Python · Speech · Bilingual (Hindi / English)</sub>
+
+AI voice assistant that handles hospital calls in both languages, built to take routine front-desk load off staff.
+
+[View repository →](https://github.com/devesh905)
+
+</td>
+<td width="50%" valign="top">
+
+**Auditorium Booking**<br/>
+<sub>ASP.NET Core · EF Core · SQL Server</sub>
+
+Booking and scheduling system for a university convocation center, replacing manual coordination with a single source of truth.
+
+[View repository →](https://github.com/devesh905)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### How the ICU pipeline flows
+
+```mermaid
+flowchart LR
+    A[Bedside devices] -->|HL7 / TCP-IP| B[Ingestion service]
+    B --> C[(SQL Server)]
+    B -->|SignalR| D[Live dashboard]
+    D --> E[ECG waveform + vitals]
+```
+
+<br/>
+
+### Stack
+
+| | |
+|:--|:--|
+| **Backend** | ![C#](https://img.shields.io/badge/C%23-0f172a?style=flat-square&logo=csharp&logoColor=38bdf8) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0f172a?style=flat-square&logo=dotnet&logoColor=38bdf8) ![EF Core](https://img.shields.io/badge/EF_Core-0f172a?style=flat-square&logo=dotnet&logoColor=38bdf8) ![SignalR](https://img.shields.io/badge/SignalR-0f172a?style=flat-square&logo=dotnet&logoColor=38bdf8) ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38bdf8) ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8) |
+| **Data** | ![SQL Server](https://img.shields.io/badge/SQL_Server-0f172a?style=flat-square&logo=microsoftsqlserver&logoColor=38bdf8) ![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=38bdf8) ![Redis](https://img.shields.io/badge/Redis-0f172a?style=flat-square&logo=redis&logoColor=38bdf8) |
+| **Tooling** | ![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=38bdf8) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=38bdf8) ![Postman](https://img.shields.io/badge/Postman-0f172a?style=flat-square&logo=postman&logoColor=38bdf8) ![Power BI](https://img.shields.io/badge/Power_BI-0f172a?style=flat-square&logo=powerbi&logoColor=38bdf8) |
+
+<sub>Patterns I work with: REST API design · Repository and CQRS · JWT auth · Clean architecture · Redis caching and pub/sub</sub>
+
+<br/>
+
+### Currently
+
+- Deepening microservices and container-based deployment
+- Exploring Redis Pub/Sub alongside SignalR for scaling real-time systems
+- Applying Python to make backends smarter
+
+<br/>
+
+### GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=devesh905&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&hide_title=false&count_private=true" alt="GitHub stats"/>
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devesh905&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1" alt="Top languages"/>
 
 </div>
 
 <br/>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devesh-kumar-upadhyay)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devesh905)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deveshkumarupadhayay@gmail.com)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```csharp
-var devesh = new Developer
-{
-    Name        = "Devesh Kumar Upadhyay",
-    Role        = "Full Stack .NET Developer",
-    Location    = "Meerut, Uttar Pradesh, India",
-    Stack       = new[] { "ASP.NET Core", "React", "Entity Framework Core",
-                          "SignalR", "Microservices", "Docker", "Redis", "Python" },
-    CurrentFocus = "Building scalable, cloud-ready full-stack web applications",
-    OpenToWork  = true
-};
-```
-
----
-
-## 🛠️ Tech Stack
-
-### 🔷 Backend
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🗄️ Databases & Caching
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00008B?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### ☁️ DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 📊 Data & Analytics
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
----
-
-## 🏗️ Architecture & Concepts
-
-```
-✅ RESTful API Design          ✅ Microservices Architecture
-✅ Real-time Apps (SignalR)    ✅ Caching Strategies (Redis)
-✅ Repository & CQRS Pattern   ✅ JWT Authentication & OAuth
-✅ Containerization (Docker)   ✅ Database Design & ORM (EF Core)
-✅ CI/CD Pipelines             ✅ MVC & Clean Architecture
-```
-
----
-
-## 🌱 Goals
-
-- 🚀 Build production-grade **Full Stack applications** with **ASP.NET Core + React**
-- 🐳 Deep-dive into **Microservices**, **Docker**, and **cloud deployment**
-- ⚡ Explore **real-time systems** using **SignalR** and **Redis Pub/Sub**
-- 🤖 Apply **Python & ML** to enhance backend intelligence
-
----
-
-## 💬 Let's Talk About
-
-> `ASP.NET Core` · `Web API Design` · `Entity Framework Core` · `React` · `SignalR`
-> `Microservices` · `Docker` · `Redis` · `SQL` · `Power BI` · `Python`
-
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
-
-*"Clean code always looks like it was written by someone who cares."*
+<sub>Let's talk about APIs, real-time systems, or anything that needs to scale &nbsp;·&nbsp; <a href="mailto:deveshkumarupadhayay@gmail.com">deveshkumarupadhayay@gmail.com</a></sub>
 
 </div>
