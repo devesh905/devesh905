@@ -6,7 +6,7 @@
 
 **Full Stack .NET Developer** &nbsp;·&nbsp; Real-time systems, clean APIs, things that stay up
 
-<sub>Meerut, India &nbsp;·&nbsp; Open to work</sub>
+<sub>Delhi NCR, India &nbsp;·&nbsp; Open to work</sub>
 
 <br/>
 
